@@ -1,5 +1,10 @@
 # opencode-local-subagent
 
+> **Why I built it:** to let Claude hand routine work to a local model without trusting it
+> blindly. Every run is sandboxed (macOS seatbelt, Linux/WSL2 bubblewrap), limited by a
+> permission profile, and edits land in a throwaway git worktree that Claude reviews before
+> merging. Tested against OpenCode 1.x and 2.x with CI on macOS and Linux.
+
 [![tests](https://github.com/EricV2001/opencode-local-subagent/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/EricV2001/opencode-local-subagent/actions/workflows/shellcheck.yml)
 
 A [Claude Code](https://claude.com/claude-code) skill that lets Claude hand tasks to a **local
